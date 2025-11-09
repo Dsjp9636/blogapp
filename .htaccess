@@ -1,0 +1,23 @@
+# Set PHP settings
+php_flag display_errors off
+php_value error_reporting 0
+
+# Set default page
+DirectoryIndex index.php
+
+# Enable URL rewriting
+RewriteEngine On
+
+# Protect config file
+<Files "config.php">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Disable directory listing
+Options -Indexes
+
+# Increase upload limits
+php_value upload_max_filesize 10M
+php_value post_max_size 10M
+php_value max_execution_time 300
