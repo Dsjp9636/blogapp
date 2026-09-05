@@ -224,7 +224,7 @@ This project demonstrates:
 **Dineth Sanjula**
 - Course: IN2120 Web Programming
 - Institution:University of Moratuwa
-- GitHub:(https://github.com/Dsjp9636)
+- GitHub:(https://github.com/sanjulajpd)
 
 ## 🙏 Acknowledgments
 
